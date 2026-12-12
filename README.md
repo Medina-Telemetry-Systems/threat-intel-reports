@@ -19,6 +19,7 @@ detection rules and vulnerability advisories these reports refer to, plus an
 ### Weekly summaries
 | Week | Highlights |
 |:--|:--|
+| [6–12 December 2026](weekly/2026-W50.md) | 12 KEV additions, 9 with three-day deadlines (Exchange, Cisco Secure Email Gateway, .NET Framework "NemesIIS", IIS, Fortinet); 436 ransomware leak-site postings; N0n most active for a fourth week |
 | [29 November – 5 December 2026](weekly/2026-W49.md) | 6 KEV additions, 4 with three-day deadlines (Azure API Management, PingIDM (2), Rejetto HFS); 504 ransomware leak-site postings; N0n most active for a third week |
 | [22–28 November 2026](weekly/2026-W48.md) | 18 KEV additions, 16 with three-day deadlines (Mitel MiCollab (5), Drupal (2), GeoServer (2), Danfoss (3)); 281 ransomware leak-site postings; N0n most active again |
 | [16–21 November 2026](weekly/2026-W47.md) | 9 KEV additions, 7 with three-day deadlines (vCenter, Cisco Expressway, SAP, Apache Roller); 343 ransomware leak-site postings; N0n most active |
